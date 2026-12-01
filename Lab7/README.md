@@ -1,2 +1,2 @@
-Ссылка на профиль Stratascratch - https://platform.stratascratch.com/user/EdKudriavtsev
-
+- Ссылка на профиль Stratascratch: https://platform.stratascratch.com/user/EdKudriavtsev
+- Ссылка на сайт курса по Базам данных с заданиями: https://www.kgeorgiy.info/courses/dbms/homeworks.html#relalgebra-students
